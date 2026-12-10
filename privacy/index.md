@@ -9,8 +9,8 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Effective date:** 2026-11-23
-**Last updated:** 2026-11-23
+**Effective date:** 2026-12-10
+**Last updated:** 2026-12-10
 
 Nagi is developed and operated by Katsumi Kobayashi ("we", "the developer").
 
@@ -46,6 +46,9 @@ privacy policy.
 
 The remaining fields are structural values that CloudKit must be able to query. They contain no
 message text, no region names, and no coordinates.
+
+If you turn on History in **Settings → Automation** (Off by default), Nagi keeps a 7-day record on
+your iPhone of why actions ran or didn't. It never leaves your device.
 
 ## 3. What you share, and with whom
 
@@ -106,8 +109,9 @@ threshold set by applicable law.
 ## 8. Your rights
 
 Depending on where you live, you may have rights to access, correct, delete, or export your
-personal information, and to be told whether it is sold or shared. Nagi does not sell or share
-personal information, and does not use it for targeted advertising or profiling.
+personal information, and to be told whether it is sold or shared. Nagi keeps your data only in
+your own iCloud account and on your device, so the developer cannot access it, and therefore
+cannot sell it, pass it on to anyone, or use it for targeted advertising or profiling.
 
 You can download the regions, actions, Streams, and messages you have entered in Nagi from
 **Settings → Privacy & Data → Download Your Data** in the app. The file (JSON) is created on your
