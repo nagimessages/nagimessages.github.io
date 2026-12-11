@@ -9,6 +9,8 @@ permalink: /support/
 
 # Support
 
+New to Nagi? See [How to Use Nagi]({{ '/guide/' | relative_url }}).
+
 ## Contact
 
 Email: **nagimessages.support@gmail.com**

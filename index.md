@@ -21,6 +21,7 @@ Nagi has no server of its own. Your places, messages, and settings live in your 
 
 - [Privacy Policy]({{ '/privacy/' | relative_url }})
 - [Terms of Service]({{ '/terms/' | relative_url }})
+- [How to Use Nagi]({{ '/guide/' | relative_url }})
 - [Support]({{ '/support/' | relative_url }})
 
 Nagi is coming soon to the App Store for iPhone (iOS 26 or later).
