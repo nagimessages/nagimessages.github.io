@@ -9,8 +9,8 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Effective date:** 2026-12-10
-**Last updated:** 2026-12-10
+**Effective date:** 2026-12-11
+**Last updated:** 2026-12-11
 
 Nagi is developed and operated by Katsumi Kobayashi ("we", "the developer").
 
@@ -34,11 +34,11 @@ privacy definitions, and its Privacy Manifest declares no collected data types.
 
 | Data | Purpose | Encryption |
 |---|---|---|
-| Region name, coordinates, and region type | To detect when you arrive at or leave a region you set up | **Encrypted** |
-| Message subject and body | The text sent automatically on a region event | **Encrypted** |
-| Stream name | The name of the group you share messages with | **Encrypted** |
+| Region name, coordinates, radius, and region type | To detect when you arrive at or leave a region you set up | **Encrypted** |
+| Message text | The text sent automatically on a region event | **Encrypted** |
+| Stream name | The name of the group you share messages with | **Encrypted** (except the invitation title, below) |
 | Action settings (chosen music, schedule, and similar) | To run the action you configured | **Encrypted** |
-| Region radius, action type, event type, and internal record links | Required in unencrypted form so the app can look records up | Not encrypted |
+| Action type, event type, and internal record links | Required in unencrypted form so the app can look records up | Not encrypted |
 
 Fields marked **Encrypted** are encrypted on your device before they are sent to iCloud, and the
 developer cannot read them. How Apple protects data stored in iCloud is described in Apple's own
@@ -46,6 +46,10 @@ privacy policy.
 
 The remaining fields are structural values that CloudKit must be able to query. They contain no
 message text, no region names, and no coordinates.
+
+One exception: when you invite someone to a Stream, the invitation shows the Stream name as its
+title, so the person can tell which Stream it is before accepting. iCloud stores this title
+unencrypted for as long as the Stream is shared.
 
 If you turn on History in **Settings → Automation** (Off by default), Nagi keeps a 7-day record on
 your iPhone of why actions ran or didn't. It never leaves your device.
